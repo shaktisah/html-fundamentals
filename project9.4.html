@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    
+    <form>
+        <fieldset>
+            <legend>IIT JEE Registeration Form</legend>
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="fullname"  required>
+        <br>
+        <br>
+        <label for="mail">Email:</label>
+        <input type="email" id="mail" name="useremail"  required>
+        <br>
+        <br>
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" name="phonenumber" > 
+        <br>
+        <br>
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="pass" required>
+        <br>
+        <br>
+        <lebal>Gender:</lebal> 
+        <input type="radio" id="male" name="gender" value="Male" required>
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label>
+        <input type="radio" id="other" name="gender" value="Other">
+        <label for="other">Other</label>
+        <br>
+        <br>
+        <label>Date of Birth:</label>
+        <input type="date" id="date" name="Date"  min="2001-01-01" max="2005-05-31"required>
+        <br>
+        <br>
+        <label for="school">School Name:</label>
+        <input type="text" id="school" name="schoolname" required>
+        <br>
+        <br>
+        <label for="board">Board:</label>
+        <select type="text" id="board" name="bname" required>
+        <option value="" disabled selected>Selected your board</option>
+        <option value="CBSE">CBSE</option>
+        <option value="NISO">NIOS</option>
+        <option value="MPBSE">MPBSE</option>
+        <option value="IOBOSE">IOBOSE</option>
+        </select>
+        <br>
+        <br>
+        <label for="year">Year of passing:</label>
+        <input type="number" id="year" name="passingyear" min="2023" max="2025" required>
+        <br>
+        <br>
+        <label for="Exam-Center">Exam-Center:</label>
+        <select  type="text" name="examcenter" id="Examcenter">
+            <option value="" disabled selected>Select Center</option>
+            <option value="delhi">delhi</option>
+            <option value="mumbai">mumbai</option>
+            <option value="patna">patna</option>
+        </select>
+        <br> 
+        <br>
+        <button>Register</button>
+        </fieldset>
+    </form>
+    
+</body>
+</html>
